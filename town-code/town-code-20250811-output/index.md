@@ -1,0 +1,59 @@
+# town-code-20250811 — TOC
+
+## Document Information
+- **Source**: town-code-20250811.pdf
+- **Pages**: 1–790
+- **Split mode**: TOC auto-level
+- **Converted**: PDF2MD (Docling)
+
+---
+
+- [00 Front matter](00-front-matter_001-016.md) — pages 1–16
+- [44 § 12-18 Jurisdiction and submission requirements.](44-12-18-jurisdiction-and-submission-requirements_017-064.md) — pages 17–64
+- [163 § 77-15 Custody, control and disposition of records.](163-77-15-custody-control-and-disposition-of-records_065-083.md) — pages 65–83
+- [189 § 127-10 Operating permits.](189-127-10-operating-permits_084-088.md) — pages 84–88
+- [192 § 127-13 Condition assessments of parking garages.](192-127-13-condition-assessments-of-parking-garages_089-148.md) — pages 89–148
+- [327 chapter 181: (Reserved)](327-chapter-181-reserved_149-188.md) — pages 149–188
+- [443 § 241-12 Vacant or abandoned properties.](443-241-12-vacant-or-abandoned-properties_189-248.md) — pages 189–248
+- [633 § 263-4 Application procedure; fee.](633-263-4-application-procedure-fee_249-300.md) — pages 249–300
+- [770 § 325-16 Dimensions and weights of vehicles.](770-325-16-dimensions-and-weights-of-vehicles_301-314.md) — pages 301–314
+- [808 § 325-49 Schedule VII: Stop Intersections.](808-325-49-schedule-vii-stop-intersections_315-325.md) — pages 315–325
+- [814 § 325-55 Schedule XIII: No Parking Any Time.](814-325-55-schedule-xiii-no-parking-any-time_326-334.md) — pages 326–334
+- [824 § 325-65 Schedule XXIII: Crosswalks.](824-325-65-schedule-xxiii-crosswalks_335-394.md) — pages 335–394
+- [1142 § 336-303 Persons to perform work.](1142-336-303-persons-to-perform-work_395-414.md) — pages 395–414
+- [1248 § DT-1 Derivation Table of 1987 Code to 2015 Code.](1248-dt-1-derivation-table-of-1987-code-to-2015-code_415-419.md) — pages 415–419
+- [1250 § DL-1 Disposition of legislation.](1250-dl-1-disposition-of-legislation_420-449.md) — pages 420–449
+- [1292 § 177-4 Definitions.](1292-177-4-definitions_450-456.md) — pages 450–456
+- [1304 § 177-14 Duties and responsibilities of the local administrator.](1304-177-14-duties-and-responsibilities-of-the-local-administrato_457-465.md) — pages 457–465
+- [1315 § 177-23 Conditions for variances.](1315-177-23-conditions-for-variances_466-468.md) — pages 466–468
+- [1319 § 218-3 License required.](1319-218-3-license-required_469-485.md) — pages 469–485
+- [1348 § 267-4 Definitions and word usage.](1348-267-4-definitions-and-word-usage_486-491.md) — pages 486–491
+- [1349 § 267-5 Stormwater pollution prevention plans.](1349-267-5-stormwater-pollution-prevention-plans_492-496.md) — pages 492–496
+- [1352 § 267-8 Inspections; performance guarantees; enforcement; penalties for offenses; fees.](1352-267-8-inspections-performance-guarantees-enforcement-penalti_497-513.md) — pages 497–513
+- [1388 § 275-15 Preliminary plat.](1388-275-15-preliminary-plat_514-516.md) — pages 514–516
+- [1389 § 275-16 Final plat.](1389-275-16-final-plat_517-529.md) — pages 517–529
+- [1400 § 275-25 Improvements.](1400-275-25-improvements_530-539.md) — pages 530–539
+- [1405 § 275-29 Terms defined.](1405-275-29-terms-defined_540-552.md) — pages 540–552
+- [1424 § 292-4 Laws applicable to all tower-based wireless communications facilities.](1424-292-4-laws-applicable-to-all-tower-based-wireless-communicat_553-562.md) — pages 553–562
+- [1425 § 292-5 Laws applicable to all nontower wireless facilities.](1425-292-5-laws-applicable-to-all-nontower-wireless-facilities_563-568.md) — pages 563–568
+- [1426 § 292-6 Laws applicable to all small wireless communications facilities.](1426-292-6-laws-applicable-to-all-small-wireless-communications-f_569-573.md) — pages 569–573
+- [1428 § 292-8 Insurance and indemnification of wireless facilities.](1428-292-8-insurance-and-indemnification-of-wireless-facilities_574-593.md) — pages 574–593
+- [1463 § 340-3 Definitions.](1463-340-3-definitions_594-598.md) — pages 594–598
+- [1464 § 340-4 Activities subject to regulation.](1464-340-4-activities-subject-to-regulation_599-602.md) — pages 599–602
+- [1467 § 340-6 Application requirements; fees and escrow.](1467-340-6-application-requirements-fees-and-escrow_603-605.md) — pages 603–605
+- [1469 § 340-8 Criteria for decisions; denial; Conservation Board report.](1469-340-8-criteria-for-decisions-denial-conservation-board-repor_606-619.md) — pages 606–619
+- [1487 § 355-4 Definitions.](1487-355-4-definitions_620-647.md) — pages 620–647
+- [1501 § 355-15 Yard improvements; building projections.](1501-355-15-yard-improvements-building-projections_648-652.md) — pages 648–652
+- [1502 § 355-16 Signs.](1502-355-16-signs_653-660.md) — pages 653–660
+- [1505 § 355-19 Scenic roadscape preservation.](1505-355-19-scenic-roadscape-preservation_661-664.md) — pages 661–664
+- [1511 § 355-24 Additional multifamily residence district regulations.](1511-355-24-additional-multifamily-residence-district-regulations_665-677.md) — pages 665–677
+- [1514 § 355-26 Additional one- and two-family residence district regulations.](1514-355-26-additional-one-and-two-family-residence-district-regu_678-688.md) — pages 678–688
+- [1517 § 355-29 Additional business district regulations.](1517-355-29-additional-business-district-regulations_689-698.md) — pages 689–698
+- [1518 § 355-30 Additional office and industrial district regulations.](1518-355-30-additional-office-and-industrial-district-regulations_699-711.md) — pages 699–711
+- [1519 § 355-31 Conservation subdivisions.](1519-355-31-conservation-subdivisions_712-717.md) — pages 712–717
+- [1520 § 355-32 Golf Course Community Floating Overlay District.](1520-355-32-golf-course-community-floating-overlay-district_718-722.md) — pages 718–722
+- [1529 § 355-40 Specific use standards and regulations.](1529-355-40-specific-use-standards-and-regulations_723-759.md) — pages 723–759
+- [1547 § 355-56 Location; improvement; use; design; maintenance.](1547-355-56-location-improvement-use-design-maintenance_760-763.md) — pages 760–763
+- [1548 § 355-57 Schedule of Off-Street Parking Requirements.](1548-355-57-schedule-of-off-street-parking-requirements_764-769.md) — pages 764–769
+- [1554 § 355-62 Standards.](1554-355-62-standards_770-777.md) — pages 770–777
+- [1568 § 355-74 Building permits.](1568-355-74-building-permits_778-790.md) — pages 778–790
